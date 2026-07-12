@@ -152,6 +152,7 @@ print("CUSTOM PREDICTION")
 print("=" * 50)
 
 new_flower = pd.DataFrame([[5.1, 3.5, 1.4, 0.2]], columns=iris.feature_names)
+prediction = lr_model.predict(new_flower)
 species_name = iris.target_names[prediction[0]]
-print(f"Input features : {new_flower[0]}")
+print(f"Input features : {new_flower.iloc[0].to_dict()}")
 print(f"Predicted species : {species_name}")
